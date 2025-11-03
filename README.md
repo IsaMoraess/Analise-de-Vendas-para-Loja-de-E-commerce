@@ -1,5 +1,3 @@
-**(Início da Sugestão de README.md)**
-
 # Análise de Vendas para Loja de E-commerce
 
 **Autor(a):** Isabelly Moraes
