@@ -56,5 +56,3 @@ As análises foram focadas em métricas de vendas, faturamento e desempenho log�
     ```
 
 -----
-
-*Lembre-se de substituir os *placeholders* como `[coloque o link do seu GitHub aqui]`, `[seu-link-de-clone]` e quaisquer links que você queira adicionar\!*
